@@ -1,0 +1,19 @@
+{
+  "logistic": {
+    "model": "logistic",
+    "C": 0.1,
+    "class_weight": null,
+    "field_dev_macro_f1": 0.030788479007260564,
+    "val_common_macro_f1": 0.5270180088738847,
+    "val_all38_macro_f1": 0.49596144974532796,
+    "seconds": 0.9529654590296559
+  },
+  "knn": {
+    "model": "knn",
+    "n_neighbors": 15,
+    "field_dev_macro_f1": 0.02925917543125752,
+    "val_common_macro_f1": 0.6599545482415179,
+    "val_all38_macro_f1": 0.6124198779396458,
+    "seconds": 0.3536527910036966
+  }
+}

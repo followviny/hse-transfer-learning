@@ -1,0 +1,6 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.analysis.extraPaths": ["${workspaceFolder}/scripts"],
+  "files.exclude": {"**/__pycache__": true},
+  "search.exclude": {"data/raw": true, "data/cache": true, "tmp": true, ".venv": true}
+}

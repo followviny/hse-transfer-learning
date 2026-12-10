@@ -1,0 +1,19 @@
+{
+  "run_id": "cnn_s42_n25_none_lr0.001",
+  "seed": 42,
+  "fraction": 0.25,
+  "augmentation": "none",
+  "learning_rate": 0.001,
+  "epochs": 15,
+  "best_epoch": 8,
+  "train_n": 9599,
+  "field_dev_macro_f1": 0.03629136695197717,
+  "seconds": 20.533973125042394,
+  "parameters": 26166,
+  "device": "mps",
+  "fingerprint": {
+    "core_sha256": "02e0dae9fd364ca3c117b2be286a9c3869709ec8c9fe9b61eee0fb6309aa6040",
+    "config_sha256": "3f069f4b528dbf6f7aa5f6217eadc303fad2e5545a47c92a2fb72bb7f2af1a02",
+    "manifest_sha256": "93958f9bb5ef6ba801175779143f305a409ad15d376cf48e3c3fdf9e7d4e9e29"
+  }
+}

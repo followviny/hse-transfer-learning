@@ -11,3 +11,4 @@ tmp/
 # Derived image-level inventory is reproducible; compact results remain versioned
 data/processed/*.parquet
 data/processed/embeddings.npy
+reports/ml/figures/

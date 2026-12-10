@@ -1,0 +1,40 @@
+{
+  "learning_rate": 0.001,
+  "augmentation": "all",
+  "criterion": "max field_dev macro-F1 over fixed 23 common classes; ties: earlier epoch / first grid entry",
+  "augmentation_means_field_dev": {
+    "none": 0.040487463600816835,
+    "flip": 0.04064712949519717,
+    "rotation": 0.03787331802484704,
+    "color": 0.04660231386900604,
+    "crop": 0.04113942344923469,
+    "all": 0.05068943577344784
+  },
+  "classical": {
+    "logistic": {
+      "model": "logistic",
+      "C": 0.1,
+      "class_weight": null,
+      "field_dev_macro_f1": 0.030788479007260564,
+      "val_common_macro_f1": 0.5270180088738847,
+      "val_all38_macro_f1": 0.49596144974532796,
+      "seconds": 0.9529654590296559
+    },
+    "knn": {
+      "model": "knn",
+      "n_neighbors": 15,
+      "field_dev_macro_f1": 0.02925917543125752,
+      "val_common_macro_f1": 0.6599545482415179,
+      "val_all38_macro_f1": 0.6124198779396458,
+      "seconds": 0.3536527910036966
+    }
+  },
+  "run_ids": [
+    "cnn_s42_n100_none_lr0.001",
+    "cnn_s43_n100_none_lr0.001",
+    "cnn_s44_n100_none_lr0.001",
+    "cnn_s42_n100_all_lr0.001",
+    "cnn_s43_n100_all_lr0.001",
+    "cnn_s44_n100_all_lr0.001"
+  ]
+}

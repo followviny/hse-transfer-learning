@@ -1,0 +1,24 @@
+class_id,Класс,Фото,Precision,Recall,F1
+0,Apple___Apple_scab,10,0.0,0.0,0.0
+3,Apple___healthy,9,0.0,0.0,0.0
+4,Blueberry___healthy,11,0.0,0.0,0.0
+6,Cherry_(including_sour)___healthy,10,0.0,0.0,0.0
+7,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,3,0.0,0.0,0.0
+8,Corn_(maize)___Common_rust_,10,0.2222222222222222,0.2,0.21052631578947367
+11,Grape___Black_rot,8,0.0,0.0,0.0
+14,Grape___healthy,12,0.0,0.0,0.0
+17,Peach___healthy,9,0.0,0.0,0.0
+19,"Pepper,_bell___healthy",8,0.0,0.0,0.0
+20,Potato___Early_blight,6,0.09090909090909091,0.16666666666666666,0.11764705882352941
+21,Potato___Late_blight,5,0.0,0.0,0.0
+23,Raspberry___healthy,7,0.0,0.0,0.0
+24,Soybean___healthy,8,0.0,0.0,0.0
+25,Squash___Powdery_mildew,6,0.0,0.0,0.0
+27,Strawberry___healthy,8,0.0,0.0,0.0
+28,Tomato___Bacterial_spot,8,0.14285714285714285,0.125,0.13333333333333333
+29,Tomato___Early_blight,9,0.08333333333333333,0.2222222222222222,0.12121212121212122
+30,Tomato___Late_blight,10,0.1,0.3,0.15
+31,Tomato___Leaf_Mold,6,0.0,0.0,0.0
+32,Tomato___Septoria_leaf_spot,11,0.0,0.0,0.0
+36,Tomato___Tomato_mosaic_virus,10,0.0,0.0,0.0
+37,Tomato___healthy,8,0.5,0.125,0.2

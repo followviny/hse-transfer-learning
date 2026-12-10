@@ -1,0 +1,9 @@
+image_id,path,group_id,target,common_primary,pred,confidence,nll
+030d0f74cf70e8ede86d,data/raw/plantdoc/train/Tomato leaf mosaic virus/DSC02246.JPG.jpg,030d0f74cf70e8ede86d,36,True,8,0.4693761,27.631021
+049b2178fc1b68d6c216,data/raw/plantdoc/train/Strawberry leaf/IMG_5392.JPG.jpg,049b2178fc1b68d6c216,27,True,20,0.99931943,27.631021
+056e89a9e6519e644525,data/raw/plantdoc/train/Bell_pepper leaf/green-pepper-leaf-parks-3302644.jpg,056e89a9e6519e644525,19,True,29,0.6036433,27.631021
+05d8a8cc233395f9f127,data/raw/plantdoc/train/Blueberry leaf/P1200701+Vaccinium+ovalifolium+Oval-leaf+Blueberry+fruit++Heather+Meadows+cr.jpg,05d8a8cc233395f9f127,4,True,11,0.7331718,27.631021
+069dc8398031738f46dc,data/raw/plantdoc/train/Raspberry leaf/IMG_1982.jpg,069dc8398031738f46dc,23,True,12,0.84682876,27.631021
+084f883e49d97049a01b,data/raw/plantdoc/train/Blueberry leaf/blueberry-chlorotic-leaves_2.jpg,084f883e49d97049a01b,4,True,13,0.6041247,27.631021
+0a18afad25c53e31295f,data/raw/plantdoc/train/Peach leaf/Peach_leaves_raw.jpg,0a18afad25c53e31295f,17,True,7,0.34239197,27.631021
+0ae56d9e54d2073dde46,data/raw/plantdoc/train/Apple leaf/apple-tree-leaves.jpg,0ae56d9e54d2073dde46,3,True,26,0.5970607,27.631021

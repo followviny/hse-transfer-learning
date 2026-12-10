@@ -1,0 +1,20 @@
+{
+  "metric": "macro_f1_common_23",
+  "metric_status": "proposal_not_yet_agreed_with_curator",
+  "selection_split": "field_dev",
+  "training_split": "train",
+  "manifest": "splits/manifest.csv",
+  "seeds": [42, 43, 44],
+  "fractions": [0.1, 0.25, 0.5, 1.0],
+  "augmentations": ["none", "flip", "rotation", "color", "crop", "all"],
+  "image_size": 128,
+  "epochs": 15,
+  "batch_size": 128,
+  "learning_rates": [0.001, 0.003],
+  "weight_decay": 0.0001,
+  "logistic_C": [0.1, 1.0, 10.0],
+  "knn_k": [5, 15, 31],
+  "selection_rule": "max field_dev macro-F1 over fixed 23 common classes; ties: earlier epoch / first grid entry",
+  "learning_curve_rule": "same epochs, learning rate and no augmentations; nested class-stratified groups for each seed",
+  "test_rule": "evaluate selected classical models, no-augmentation CNN and augmentation selected by mean field_dev score, only after selection is saved"
+}

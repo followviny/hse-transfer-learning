@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "cnn_runs": 28,
+  "classical_configurations": 9,
+  "train_images": 37965,
+  "test_field_common_images": 192,
+  "metric": "macro_f1_common_23",
+  "metric_status": "proposal_not_yet_agreed_with_curator",
+  "core_sha256": "02e0dae9fd364ca3c117b2be286a9c3869709ec8c9fe9b61eee0fb6309aa6040",
+  "manifest_sha256": "93958f9bb5ef6ba801175779143f305a409ad15d376cf48e3c3fdf9e7d4e9e29",
+  "notebook_outputs_checked": true,
+  "cpu_checkpoint_predictions_reproduced": 366
+}

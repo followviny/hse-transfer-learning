@@ -1,0 +1,150 @@
+target,pred,Число ошибок,Правильный класс,Предсказание
+11,12,47,Grape___Black_rot,Grape___Esca_(Black_Measles)
+19,24,28,"Pepper,_bell___healthy",Soybean___healthy
+14,24,26,Grape___healthy,Soybean___healthy
+31,32,25,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot
+30,37,23,Tomato___Late_blight,Tomato___healthy
+29,34,20,Tomato___Early_blight,Tomato___Target_Spot
+30,20,19,Tomato___Late_blight,Potato___Early_blight
+30,33,18,Tomato___Late_blight,Tomato___Spider_mites Two-spotted_spider_mite
+32,37,17,Tomato___Septoria_leaf_spot,Tomato___healthy
+29,33,17,Tomato___Early_blight,Tomato___Spider_mites Two-spotted_spider_mite
+28,34,15,Tomato___Bacterial_spot,Tomato___Target_Spot
+11,26,12,Grape___Black_rot,Strawberry___Leaf_scorch
+0,27,10,Apple___Apple_scab,Strawberry___healthy
+30,21,10,Tomato___Late_blight,Potato___Late_blight
+29,13,9,Tomato___Early_blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+30,32,9,Tomato___Late_blight,Tomato___Septoria_leaf_spot
+36,37,8,Tomato___Tomato_mosaic_virus,Tomato___healthy
+6,24,8,Cherry_(including_sour)___healthy,Soybean___healthy
+17,3,8,Peach___healthy,Apple___healthy
+19,27,8,"Pepper,_bell___healthy",Strawberry___healthy
+25,37,8,Squash___Powdery_mildew,Tomato___healthy
+11,13,7,Grape___Black_rot,Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+8,7,7,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot
+24,22,7,Soybean___healthy,Potato___healthy
+21,32,7,Potato___Late_blight,Tomato___Septoria_leaf_spot
+29,3,7,Tomato___Early_blight,Apple___healthy
+19,23,7,"Pepper,_bell___healthy",Raspberry___healthy
+29,37,7,Tomato___Early_blight,Tomato___healthy
+31,37,7,Tomato___Leaf_Mold,Tomato___healthy
+28,24,6,Tomato___Bacterial_spot,Soybean___healthy
+28,13,6,Tomato___Bacterial_spot,Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+32,27,6,Tomato___Septoria_leaf_spot,Strawberry___healthy
+19,34,6,"Pepper,_bell___healthy",Tomato___Target_Spot
+21,33,6,Potato___Late_blight,Tomato___Spider_mites Two-spotted_spider_mite
+0,32,5,Apple___Apple_scab,Tomato___Septoria_leaf_spot
+14,23,5,Grape___healthy,Raspberry___healthy
+29,32,5,Tomato___Early_blight,Tomato___Septoria_leaf_spot
+30,34,5,Tomato___Late_blight,Tomato___Target_Spot
+3,25,5,Apple___healthy,Squash___Powdery_mildew
+30,31,5,Tomato___Late_blight,Tomato___Leaf_Mold
+23,27,5,Raspberry___healthy,Strawberry___healthy
+24,33,4,Soybean___healthy,Tomato___Spider_mites Two-spotted_spider_mite
+21,37,4,Potato___Late_blight,Tomato___healthy
+28,12,4,Tomato___Bacterial_spot,Grape___Esca_(Black_Measles)
+32,20,4,Tomato___Septoria_leaf_spot,Potato___Early_blight
+20,37,4,Potato___Early_blight,Tomato___healthy
+20,34,4,Potato___Early_blight,Tomato___Target_Spot
+30,29,4,Tomato___Late_blight,Tomato___Early_blight
+30,24,4,Tomato___Late_blight,Soybean___healthy
+0,1,4,Apple___Apple_scab,Apple___Black_rot
+3,37,4,Apple___healthy,Tomato___healthy
+4,27,4,Blueberry___healthy,Strawberry___healthy
+11,23,4,Grape___Black_rot,Raspberry___healthy
+14,27,4,Grape___healthy,Strawberry___healthy
+11,27,3,Grape___Black_rot,Strawberry___healthy
+21,24,3,Potato___Late_blight,Soybean___healthy
+29,30,3,Tomato___Early_blight,Tomato___Late_blight
+4,37,3,Blueberry___healthy,Tomato___healthy
+3,4,3,Apple___healthy,Blueberry___healthy
+28,11,3,Tomato___Bacterial_spot,Grape___Black_rot
+25,20,3,Squash___Powdery_mildew,Potato___Early_blight
+0,21,3,Apple___Apple_scab,Potato___Late_blight
+30,16,3,Tomato___Late_blight,Peach___Bacterial_spot
+20,24,3,Potato___Early_blight,Soybean___healthy
+32,24,3,Tomato___Septoria_leaf_spot,Soybean___healthy
+36,33,3,Tomato___Tomato_mosaic_virus,Tomato___Spider_mites Two-spotted_spider_mite
+0,16,3,Apple___Apple_scab,Peach___Bacterial_spot
+21,22,2,Potato___Late_blight,Potato___healthy
+29,12,2,Tomato___Early_blight,Grape___Esca_(Black_Measles)
+7,12,2,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Grape___Esca_(Black_Measles)
+3,0,2,Apple___healthy,Apple___Apple_scab
+7,9,2,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight
+20,13,2,Potato___Early_blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+29,1,2,Tomato___Early_blight,Apple___Black_rot
+0,14,2,Apple___Apple_scab,Grape___healthy
+3,24,2,Apple___healthy,Soybean___healthy
+3,28,2,Apple___healthy,Tomato___Bacterial_spot
+28,16,2,Tomato___Bacterial_spot,Peach___Bacterial_spot
+36,32,2,Tomato___Tomato_mosaic_virus,Tomato___Septoria_leaf_spot
+29,31,2,Tomato___Early_blight,Tomato___Leaf_Mold
+30,28,2,Tomato___Late_blight,Tomato___Bacterial_spot
+29,35,2,Tomato___Early_blight,Tomato___Tomato_Yellow_Leaf_Curl_Virus
+30,25,2,Tomato___Late_blight,Squash___Powdery_mildew
+3,31,2,Apple___healthy,Tomato___Leaf_Mold
+3,33,2,Apple___healthy,Tomato___Spider_mites Two-spotted_spider_mite
+3,34,2,Apple___healthy,Tomato___Target_Spot
+21,3,2,Potato___Late_blight,Apple___healthy
+28,20,2,Tomato___Bacterial_spot,Potato___Early_blight
+32,16,2,Tomato___Septoria_leaf_spot,Peach___Bacterial_spot
+32,22,2,Tomato___Septoria_leaf_spot,Potato___healthy
+21,30,2,Potato___Late_blight,Tomato___Late_blight
+19,1,2,"Pepper,_bell___healthy",Apple___Black_rot
+21,34,2,Potato___Late_blight,Tomato___Target_Spot
+25,27,2,Squash___Powdery_mildew,Strawberry___healthy
+31,33,2,Tomato___Leaf_Mold,Tomato___Spider_mites Two-spotted_spider_mite
+11,35,2,Grape___Black_rot,Tomato___Tomato_Yellow_Leaf_Curl_Virus
+32,1,2,Tomato___Septoria_leaf_spot,Apple___Black_rot
+32,36,2,Tomato___Septoria_leaf_spot,Tomato___Tomato_mosaic_virus
+0,3,2,Apple___Apple_scab,Apple___healthy
+31,0,1,Tomato___Leaf_Mold,Apple___Apple_scab
+36,34,1,Tomato___Tomato_mosaic_virus,Tomato___Target_Spot
+32,26,1,Tomato___Septoria_leaf_spot,Strawberry___Leaf_scorch
+30,27,1,Tomato___Late_blight,Strawberry___healthy
+3,29,1,Apple___healthy,Tomato___Early_blight
+32,13,1,Tomato___Septoria_leaf_spot,Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+3,27,1,Apple___healthy,Strawberry___healthy
+32,0,1,Tomato___Septoria_leaf_spot,Apple___Apple_scab
+0,25,1,Apple___Apple_scab,Squash___Powdery_mildew
+0,37,1,Apple___Apple_scab,Tomato___healthy
+30,19,1,Tomato___Late_blight,"Pepper,_bell___healthy"
+30,35,1,Tomato___Late_blight,Tomato___Tomato_Yellow_Leaf_Curl_Virus
+30,36,1,Tomato___Late_blight,Tomato___Tomato_mosaic_virus
+31,3,1,Tomato___Leaf_Mold,Apple___healthy
+19,22,1,"Pepper,_bell___healthy",Potato___healthy
+4,32,1,Blueberry___healthy,Tomato___Septoria_leaf_spot
+30,14,1,Tomato___Late_blight,Grape___healthy
+19,4,1,"Pepper,_bell___healthy",Blueberry___healthy
+24,27,1,Soybean___healthy,Strawberry___healthy
+11,33,1,Grape___Black_rot,Tomato___Spider_mites Two-spotted_spider_mite
+24,3,1,Soybean___healthy,Apple___healthy
+23,33,1,Raspberry___healthy,Tomato___Spider_mites Two-spotted_spider_mite
+17,1,1,Peach___healthy,Apple___Black_rot
+21,27,1,Potato___Late_blight,Strawberry___healthy
+19,6,1,"Pepper,_bell___healthy",Cherry_(including_sour)___healthy
+30,13,1,Tomato___Late_blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+20,32,1,Potato___Early_blight,Tomato___Septoria_leaf_spot
+20,26,1,Potato___Early_blight,Strawberry___Leaf_scorch
+20,12,1,Potato___Early_blight,Grape___Esca_(Black_Measles)
+20,3,1,Potato___Early_blight,Apple___healthy
+19,37,1,"Pepper,_bell___healthy",Tomato___healthy
+19,8,1,"Pepper,_bell___healthy",Corn_(maize)___Common_rust_
+11,28,1,Grape___Black_rot,Tomato___Bacterial_spot
+24,34,1,Soybean___healthy,Tomato___Target_Spot
+24,37,1,Soybean___healthy,Tomato___healthy
+28,6,1,Tomato___Bacterial_spot,Cherry_(including_sour)___healthy
+8,25,1,Corn_(maize)___Common_rust_,Squash___Powdery_mildew
+28,25,1,Tomato___Bacterial_spot,Squash___Powdery_mildew
+28,29,1,Tomato___Bacterial_spot,Tomato___Early_blight
+28,33,1,Tomato___Bacterial_spot,Tomato___Spider_mites Two-spotted_spider_mite
+28,35,1,Tomato___Bacterial_spot,Tomato___Tomato_Yellow_Leaf_Curl_Virus
+29,11,1,Tomato___Early_blight,Grape___Black_rot
+19,32,1,"Pepper,_bell___healthy",Tomato___Septoria_leaf_spot
+29,20,1,Tomato___Early_blight,Potato___Early_blight
+29,21,1,Tomato___Early_blight,Potato___Late_blight
+4,30,1,Blueberry___healthy,Tomato___Late_blight
+4,3,1,Blueberry___healthy,Apple___healthy
+30,2,1,Tomato___Late_blight,Apple___Cedar_apple_rust
+30,3,1,Tomato___Late_blight,Apple___healthy
+24,6,1,Soybean___healthy,Cherry_(including_sour)___healthy

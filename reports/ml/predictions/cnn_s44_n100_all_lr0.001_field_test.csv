@@ -1,0 +1,193 @@
+image_id,path,canonical_label,group_id,target,common_primary,pred,confidence,true_probability,nll
+3d7fe6ce3e8402307747,data/raw/plantdoc/test/Apple Scab Leaf/052609%20Hartman%20Crabapple%20scab%20single%20leaf.JPG.jpg,Apple___Apple_scab,3d7fe6ce3e8402307747,0,True,30,0.62812614,0.015920378,4.1401553
+2158d3dd061ef6b65f15,data/raw/plantdoc/test/Apple Scab Leaf/1b321015-6e33-4f18-aade-888f4383fe92.jpeg.jpg,Apple___Apple_scab,2158d3dd061ef6b65f15,0,True,30,0.41526434,6.6530483e-06,11.920435
+af43824bbc7c923fabd5,data/raw/plantdoc/test/Apple Scab Leaf/28-500x375.jpg,Apple___Apple_scab,af43824bbc7c923fabd5,0,True,2,0.37778497,0.001459037,6.5299788
+bd9760f11ed33ef3787e,data/raw/plantdoc/test/Apple Scab Leaf/816.jpg,Apple___Apple_scab,bd9760f11ed33ef3787e,0,True,16,0.7595392,5.848059e-07,14.351986
+eb34ba8895dd0c433bc5,data/raw/plantdoc/test/Apple Scab Leaf/apple%20scab%20leaf.jpg,Apple___Apple_scab,eb34ba8895dd0c433bc5,0,True,16,0.8079635,8.20363e-05,9.408349
+9933d15f22b8b44c9c87,data/raw/plantdoc/test/Apple Scab Leaf/apple%20scabnew.jpg,Apple___Apple_scab,9933d15f22b8b44c9c87,0,True,31,0.76619744,2.2471768e-05,10.703251
+8f93aeb38d5a871ad2d0,data/raw/plantdoc/test/Apple Scab Leaf/apple-scab-5366820.jpg,Apple___Apple_scab,8f93aeb38d5a871ad2d0,0,True,18,0.65810984,0.06020244,2.8100424
+f0d59b1063911f6b2ad9,data/raw/plantdoc/test/Apple Scab Leaf/apples_apple-scab_01_zoom.jpg,Apple___Apple_scab,f0d59b1063911f6b2ad9,0,True,7,0.5897104,0.007950696,4.834496
+46179bc0f1d970c25f70,data/raw/plantdoc/test/Apple Scab Leaf/apples_apple-scab_02_thm.jpg,Apple___Apple_scab,46179bc0f1d970c25f70,0,True,20,0.6526552,0.0011093565,6.803975
+a25a81e401649e7a4d66,data/raw/plantdoc/test/Apple Scab Leaf/apples_apple-scab_10_zoom.jpg,Apple___Apple_scab,a25a81e401649e7a4d66,0,True,16,0.64324427,0.024211047,3.7209463
+b07503059a3854d867a0,data/raw/plantdoc/test/Apple leaf/20180511_090912-14gtw8a-e1526047952754.jpg,Apple___healthy,b07503059a3854d867a0,3,True,29,0.45014033,4.488085e-05,10.011499
+e44f9fde2869f64a1c72,data/raw/plantdoc/test/Apple leaf/20180511_091133-24l1vhg-e1526047988236.jpg,Apple___healthy,e44f9fde2869f64a1c72,3,True,30,0.17866482,0.14611192,1.9233824
+2b6293103faf8f0fe957,data/raw/plantdoc/test/Apple leaf/20180511_091252-1gy5xf5-e1526048000596.jpg,Apple___healthy,2b6293103faf8f0fe957,3,True,30,0.5640695,0.1687226,1.7794993
+ae909d537a7b30a0e6f0,data/raw/plantdoc/test/Apple leaf/4120978-single-green-leaf-of-apple-tree.jpg,Apple___healthy,ae909d537a7b30a0e6f0,3,True,4,0.4512474,0.3949295,0.929048
+7625da82665a9dc69545,data/raw/plantdoc/test/Apple leaf/Apple-Leaf-Wallpaper-17.jpg,Apple___healthy,7625da82665a9dc69545,3,True,25,0.7470305,0.0005834815,7.446498
+aba7b8b45ba7b0b2038c,data/raw/plantdoc/test/Apple leaf/apple-leaf-14319997.jpg,Apple___healthy,aba7b8b45ba7b0b2038c,3,True,3,0.6654638,0.6654638,0.40727103
+80d6ffb2e9e8bdfd52f0,data/raw/plantdoc/test/Apple leaf/apple-leaf-9834637.jpg,Apple___healthy,80d6ffb2e9e8bdfd52f0,3,True,3,0.7685899,0.7685899,0.26319772
+0ca68505198e6c9a444a,data/raw/plantdoc/test/Apple leaf/apple-leaf-closeup-37636177.jpg,Apple___healthy,0ca68505198e6c9a444a,3,True,3,0.98037475,0.98037475,0.01982038
+e862137cbe7ee6d8e0e0,data/raw/plantdoc/test/Apple leaf/apple-leaf-isolated-white-background-56631026.jpg,Apple___healthy,e862137cbe7ee6d8e0e0,3,True,11,0.4573395,0.16585359,1.7966498
+7aa6b09ba2d30b91f95f,data/raw/plantdoc/test/Bell_pepper leaf/10148582-green-leaf-of-pepper.jpg,"Pepper,_bell___healthy",7aa6b09ba2d30b91f95f,19,True,19,0.7904058,0.7904058,0.23520878
+aaf22af0d1e476b273e1,data/raw/plantdoc/test/Bell_pepper leaf/4825902504_5fa80b65b8_z.jpg,"Pepper,_bell___healthy",aaf22af0d1e476b273e1,19,True,29,0.5360657,0.009517858,4.6545854
+ccb4571123abb511d627,data/raw/plantdoc/test/Bell_pepper leaf/GREEN%20BELL%20PLANT%20YELLOW%20LEAF.JPG.jpg,"Pepper,_bell___healthy",ccb4571123abb511d627,19,True,29,0.783446,4.2080437e-08,16.983683
+b1b284cd16fe2a8f2edf,data/raw/plantdoc/test/Bell_pepper leaf/IMG_1629.JPG?1507122477.jpg,"Pepper,_bell___healthy",b1b284cd16fe2a8f2edf,19,True,1,0.29844773,0.0007666006,7.1735444
+999d11cfaaf2c7513ee7,data/raw/plantdoc/test/Bell_pepper leaf/RnGnC.jpg,"Pepper,_bell___healthy",999d11cfaaf2c7513ee7,19,True,30,0.7643873,0.012792577,4.35889
+1809733df45d923406f9,data/raw/plantdoc/test/Bell_pepper leaf/e33155.jpg,"Pepper,_bell___healthy",1809733df45d923406f9,19,True,20,0.5579886,3.2146254e-05,10.345215
+64eaf73b2d6d692915f2,data/raw/plantdoc/test/Bell_pepper leaf/pepper_leaf.jpg,"Pepper,_bell___healthy",64eaf73b2d6d692915f2,19,True,16,0.49739715,0.021537913,3.8379405
+8e1c5eea053f2c25e106,data/raw/plantdoc/test/Bell_pepper leaf/why-are-my-pepper-plants-yellow-yellow-pepper-plants-yellow-leaves-green-veins-pepper-plants-yellow-veins.jpg,"Pepper,_bell___healthy",8e1c5eea053f2c25e106,19,True,28,0.91589,3.5181758e-05,10.254983
+e851d71d358b9e6dff01,data/raw/plantdoc/test/Blueberry leaf/P1200665+Vaccinium+alaskaense+vs+ovalifolium+leaf+and++twig+cr.jpg,Blueberry___healthy,e851d71d358b9e6dff01,4,True,16,0.94353783,0.00013007107,8.94743
+23ed5acc886e4bef2f53,data/raw/plantdoc/test/Blueberry leaf/P1200701+Vaccinium+ovalifolium+Oval-leaf+Blueberry+leaf+margin+Heather+Meadows+cr.jpg,Blueberry___healthy,23ed5acc886e4bef2f53,4,True,16,0.9030812,2.12558e-15,27.631021
+a529f66dfb2461fd2e32,data/raw/plantdoc/test/Blueberry leaf/blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg,Blueberry___healthy,a529f66dfb2461fd2e32,4,True,30,0.5496354,1.9060261e-08,17.77566
+a8932bea9992a8370601,data/raw/plantdoc/test/Blueberry leaf/blueberrysilverleaf16-1372b.jpg,Blueberry___healthy,a8932bea9992a8370601,4,True,3,0.99801874,1.7294866e-05,10.965101
+248c8c13f2426c344bb5,data/raw/plantdoc/test/Blueberry leaf/leaf-blueberry-15281271.jpg,Blueberry___healthy,248c8c13f2426c344bb5,4,True,16,0.8422717,0.0042142007,5.4692955
+5a8c85bbbaf7f31b515e,data/raw/plantdoc/test/Blueberry leaf/northern-highbush-blueberry-blue-huckleberry-vaccinium-corymbosum-EHNXRR.jpg,Blueberry___healthy,5a8c85bbbaf7f31b515e,4,True,16,0.9993949,2.1799893e-17,27.631021
+e7e2b63bfd611c579492,data/raw/plantdoc/test/Blueberry leaf/stock-photo-blueberry-leaf-closeup-isolated-on-white-306486470.jpg,Blueberry___healthy,e7e2b63bfd611c579492,4,True,16,0.4214818,0.09439296,2.3602889
+d3a2f658cf4d9a1f743a,data/raw/plantdoc/test/Blueberry leaf/stock-photo-green-blueberry-leaf-isolated-with-clipping-path-550344304.jpg,Blueberry___healthy,d3a2f658cf4d9a1f743a,4,True,3,0.4975315,0.06293435,2.7656631
+27419eae6cfb315eec4d,data/raw/plantdoc/test/Blueberry leaf/stock-photo-two-sides-of-blueberry-leaf-isolated-on-white-15582232.jpg,Blueberry___healthy,27419eae6cfb315eec4d,4,True,19,0.4586808,0.093442425,2.3704097
+1e09202ecf98c3d8b7b4,data/raw/plantdoc/test/Blueberry leaf/vaccinium-angustifolium-low-bush-blueberry_0830_124221.jpg,Blueberry___healthy,1e09202ecf98c3d8b7b4,4,True,16,0.27840468,2.308009e-11,24.49205
+c8bc780e3eab600ad2b0,data/raw/plantdoc/test/Blueberry leaf/vaccinium_angustifolium_leaf2.JPG.jpg,Blueberry___healthy,c8bc780e3eab600ad2b0,4,True,16,0.8264627,1.7452625e-07,15.561191
+6551db6de0bfb61aa4a6,data/raw/plantdoc/test/Cherry leaf/d7b79dbc0bca0eb3e63fbe5dfb256ccd53d90a4eb1413_1260x1260.jpg,Cherry_(including_sour)___healthy,6551db6de0bfb61aa4a6,6,True,4,0.7499523,2.0098491e-06,13.117451
+d8c00b08ec0e90799277,data/raw/plantdoc/test/Cherry leaf/e52bbb9a08ede2948ba0c006f02fe7b053ad7831d1df6_1260x1260.jpg,Cherry_(including_sour)___healthy,d8c00b08ec0e90799277,6,True,13,0.1691933,3.1410193e-06,12.670963
+2ab019cadbf431377c3d,data/raw/plantdoc/test/Cherry leaf/ed12ff77ce021883de241830dee55e2e53d2c93231699_1260x1260.jpg,Cherry_(including_sour)___healthy,2ab019cadbf431377c3d,6,True,4,0.69192934,6.7329293e-06,11.908501
+94a9a310cdd517d6adb9,data/raw/plantdoc/test/Cherry leaf/fc729af279e9087d00bd32d89a1552a756a3ad9de7f2b_1260x1260.jpg,Cherry_(including_sour)___healthy,94a9a310cdd517d6adb9,6,True,4,0.6078394,8.844832e-06,11.635677
+fb28792a05708bcde563,data/raw/plantdoc/test/Cherry leaf/five-cherry-tree-green-leaves-white-isolated-background-34493587.jpg,Cherry_(including_sour)___healthy,fb28792a05708bcde563,6,True,3,0.9330427,3.3658232e-06,12.601838
+e913af467f199517bad7,data/raw/plantdoc/test/Cherry leaf/prunsero_leaf1.jpg,Cherry_(including_sour)___healthy,e913af467f199517bad7,6,True,8,0.5032266,8.883331e-08,16.236504
+b8bd278599e1e6550a2a,data/raw/plantdoc/test/Cherry leaf/prunsero_leaf2.jpg,Cherry_(including_sour)___healthy,b8bd278599e1e6550a2a,6,True,1,0.5722538,1.0412291e-06,13.775108
+44f9987fb0c5abd9e1be,data/raw/plantdoc/test/Cherry leaf/prunus-virginiana-le-gmittelhauser.jpg,Cherry_(including_sour)___healthy,44f9987fb0c5abd9e1be,6,True,25,0.34269455,2.580822e-06,12.867403
+2fdc71e51d71b55639b3,data/raw/plantdoc/test/Cherry leaf/red-cherry-tree-leaf-isolated-crisp-white-background-35742030.jpg,Cherry_(including_sour)___healthy,2fdc71e51d71b55639b3,6,True,16,0.8394395,4.1085912e-10,21.61277
+954ef512ab139c25aea9,data/raw/plantdoc/test/Cherry leaf/three-vibrant-leaves-bird-cherry-tree-13905898.jpg,Cherry_(including_sour)___healthy,954ef512ab139c25aea9,6,True,16,0.9999782,2.0588462e-16,27.631021
+f0bdde82984d1abfe988,data/raw/plantdoc/test/Corn Gray leaf spot/rsz0803Figure6.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,f0bdde82984d1abfe988,7,True,16,0.46064192,0.012368732,4.3925834
+ccf1f2b5e5c2713ccbc4,"data/raw/plantdoc/test/Corn Gray leaf spot/show_picture.asp?id=aaaaaaaaaaogcqq&w2=420&h2=378&clip=center,420,378&meta=0.jpg",Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,ccf1f2b5e5c2713ccbc4,7,True,18,0.9406242,0.0019542095,6.2377696
+b7646262f1ae4f010658,data/raw/plantdoc/test/Corn Gray leaf spot/strom5.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,b7646262f1ae4f010658,7,True,26,0.6124283,0.02815948,3.5698712
+f29e9f25964cdff8877c,data/raw/plantdoc/test/Corn rust leaf/0796.39maizerust.jpg,Corn_(maize)___Common_rust_,f29e9f25964cdff8877c,8,True,28,0.5085167,0.05457524,2.908175
+50825cad30ef2be21182,data/raw/plantdoc/test/Corn rust leaf/0796.40comrust.jpg,Corn_(maize)___Common_rust_,50825cad30ef2be21182,8,True,8,0.35676885,0.35676885,1.0306672
+da8a084e2d64d5e46fcf,data/raw/plantdoc/test/Corn rust leaf/0796.47southrust.jpg,Corn_(maize)___Common_rust_,da8a084e2d64d5e46fcf,8,True,30,0.616258,5.3512627e-05,9.835593
+53f29100c37870202ea4,data/raw/plantdoc/test/Corn rust leaf/0796.52srusttelia.jpg,Corn_(maize)___Common_rust_,53f29100c37870202ea4,8,True,18,0.89711887,0.00062735094,7.3740044
+6794c370be7f530aa132,data/raw/plantdoc/test/Corn rust leaf/12-19striprustJIM.jpg,Corn_(maize)___Common_rust_,6794c370be7f530aa132,8,True,16,0.87828326,0.0035410614,5.6433287
+af1f8377581ca998744a,data/raw/plantdoc/test/Corn rust leaf/1355.50commonrust.jpg,Corn_(maize)___Common_rust_,af1f8377581ca998744a,8,True,16,0.91990167,0.0020094244,6.209907
+a921824726b037298953,data/raw/plantdoc/test/Corn rust leaf/2256-body-1501555581-1.jpg,Corn_(maize)___Common_rust_,a921824726b037298953,8,True,16,0.7785566,0.0012834489,6.6582046
+f26351d33fc11dec5933,data/raw/plantdoc/test/Corn rust leaf/393.jpg,Corn_(maize)___Common_rust_,f26351d33fc11dec5933,8,True,8,0.40021962,0.40021962,0.91574186
+ec88575ce13040fdf947,data/raw/plantdoc/test/Corn rust leaf/5496239405_d95bdb97d1_z.jpg,Corn_(maize)___Common_rust_,ec88575ce13040fdf947,8,True,16,0.4787613,0.15428321,1.8689654
+8aba1491c62c4f8a0a6a,data/raw/plantdoc/test/Corn rust leaf/80104747.jpg,Corn_(maize)___Common_rust_,8aba1491c62c4f8a0a6a,8,True,12,0.9656714,0.031530287,3.4568067
+6e3ce6468d4de840ddd9,data/raw/plantdoc/test/Peach leaf/00pe.jpg,Peach___healthy,6e3ce6468d4de840ddd9,17,True,8,0.7673634,9.788851e-09,18.442022
+4a78a2b3e28a94db6c23,data/raw/plantdoc/test/Peach leaf/7190f27ead55c0f6e3ff8b982972810a5446a9713a49d_1260x1260.jpg,Peach___healthy,4a78a2b3e28a94db6c23,17,True,4,0.6158072,0.011773722,4.441885
+15f8c49e4e69ebb2ae1f,data/raw/plantdoc/test/Peach leaf/depositphotos_3786198-Peach-leaf.jpg,Peach___healthy,15f8c49e4e69ebb2ae1f,17,True,3,0.5888369,0.025424426,3.672045
+22ca80b3e5d7732dda42,data/raw/plantdoc/test/Peach leaf/peach-leaf-10223898.jpg,Peach___healthy,22ca80b3e5d7732dda42,17,True,3,0.9209849,0.00013657968,8.8986025
+9b63206b045e0b258e7c,data/raw/plantdoc/test/Peach leaf/peach-leaf-16690421.jpg,Peach___healthy,9b63206b045e0b258e7c,17,True,3,0.9174669,0.014197699,4.2546754
+7f7468374084017d047b,data/raw/plantdoc/test/Peach leaf/peach-leaf-isolated-white-background-42295220.jpg,Peach___healthy,7f7468374084017d047b,17,True,3,0.3398816,0.2790908,1.2762182
+b257551c93326c3af072,data/raw/plantdoc/test/Peach leaf/rose_tree_220430.jpg,Peach___healthy,b257551c93326c3af072,17,True,11,0.62077487,1.5209386e-11,24.90911
+77affc197930ef402a46,data/raw/plantdoc/test/Peach leaf/stock-photo-peach-leaf-isolated-on-white-background-281097503.jpg,Peach___healthy,77affc197930ef402a46,17,True,17,0.51644677,0.51644677,0.66078305
+728639bfbcf3cc39d866,data/raw/plantdoc/test/Peach leaf/stock-photo-peach-tree-leaf-isolated-over-white-background-back-side-64472731.jpg,Peach___healthy,728639bfbcf3cc39d866,17,True,3,0.6296779,0.09006549,2.4072182
+251fad85ce211ac66d26,data/raw/plantdoc/test/Potato leaf early blight/3023.jpg,Potato___Early_blight,251fad85ce211ac66d26,20,True,20,0.7673961,0.7673961,0.26475218
+a7cd0ffbeb66c6e7f503,data/raw/plantdoc/test/Potato leaf early blight/early-blight-alternaria-alternata-leaf-spotting-on-potato-leaf-X91XJE.jpg,Potato___Early_blight,a7cd0ffbeb66c6e7f503,20,True,29,0.71156204,0.031911124,3.4448006
+ee7af8b1fe6f4481e12e,data/raw/plantdoc/test/Potato leaf early blight/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-AXK6AY.jpg,Potato___Early_blight,ee7af8b1fe6f4481e12e,20,True,29,0.91757625,0.010528172,4.5537004
+415d1c6c814093049448,data/raw/plantdoc/test/Potato leaf early blight/potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-BMMRXC.jpg,Potato___Early_blight,415d1c6c814093049448,20,True,3,0.8344241,0.00080986216,7.1186466
+6b2ce3f4de18ef5c49bc,data/raw/plantdoc/test/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesion-on-a-potato-leaf-a1w1em.jpg,Potato___Early_blight,6b2ce3f4de18ef5c49bc,20,True,8,0.45696974,0.017650887,4.036969
+c146029d4737946fa1d7,data/raw/plantdoc/test/Potato leaf early blight/potatobd001.jpg,Potato___Early_blight,c146029d4737946fa1d7,20,True,28,0.52915114,0.00044578372,7.715677
+66e6ba053f9ba0a649fd,data/raw/plantdoc/test/Potato leaf late blight/20090710-lateblight.jpg,Potato___Late_blight,66e6ba053f9ba0a649fd,21,True,3,0.47907183,3.5257071e-06,12.555429
+7af2184e603b27cbfb5e,data/raw/plantdoc/test/Potato leaf late blight/2540_600.jpg,Potato___Late_blight,7af2184e603b27cbfb5e,21,True,30,0.49517393,9.6497374e-08,16.15375
+c53fdb261414189df0b9,data/raw/plantdoc/test/Potato leaf late blight/B2750109-Late_blight_on_a_potato_plant-SPL.jpg,Potato___Late_blight,c53fdb261414189df0b9,21,True,28,0.5013751,6.151376e-07,14.30142
+1e984e8739b85dff2083,data/raw/plantdoc/test/Potato leaf late blight/LateBlight04.jpg,Potato___Late_blight,1e984e8739b85dff2083,21,True,8,0.4816366,0.0058909995,5.13433
+842736e299b79009d70c,data/raw/plantdoc/test/Potato leaf late blight/potato-late-blight.jpg,Potato___Late_blight,842736e299b79009d70c,21,True,1,0.29783422,1.3879428e-05,11.185102
+eda99c569ceec1c98ff4,data/raw/plantdoc/test/Raspberry leaf/Raspberry-leaf.jpg,Raspberry___healthy,eda99c569ceec1c98ff4,23,True,3,0.76117235,9.6801074e-08,16.150608
+3a21519623145b5df443,data/raw/plantdoc/test/Raspberry leaf/depositphotos_1323264-Raspberry-leaf-on-white.jpg,Raspberry___healthy,3a21519623145b5df443,23,True,12,0.3194571,0.12119369,2.1103652
+5238e428e9617e904e6e,data/raw/plantdoc/test/Raspberry leaf/depositphotos_1323551-stock-photo-raspberry-leaves.jpg,Raspberry___healthy,5238e428e9617e904e6e,23,True,4,0.8485271,0.024034744,3.7282548
+bf4bec914b6694ca223a,data/raw/plantdoc/test/Raspberry leaf/depositphotos_2795312-stock-photo-green-raspberry-leaf.jpg,Raspberry___healthy,bf4bec914b6694ca223a,23,True,16,0.9703522,1.6581232e-06,13.309824
+06466b313c47fb7a490a,data/raw/plantdoc/test/Raspberry leaf/iron-deficiency-raspberry-leaf-chlorosis-isolated-32457798.jpg,Raspberry___healthy,06466b313c47fb7a490a,23,True,13,0.88399756,4.9922714e-05,9.905034
+a63e92b436f052c5bcf2,data/raw/plantdoc/test/Raspberry leaf/leaves-of-raspberry-stock-picture-2529053.jpg,Raspberry___healthy,a63e92b436f052c5bcf2,23,True,3,0.66393644,4.6688615e-06,12.274595
+b5ec9199995f04a952d2,data/raw/plantdoc/test/Raspberry leaf/three-raspberry-green-leaves-isolated-white-background-62022932.jpg,Raspberry___healthy,b5ec9199995f04a952d2,23,True,16,0.54960823,5.6209283e-06,12.089014
+8113d5fa1fbbbc622cd6,data/raw/plantdoc/test/Soyabean leaf/07feb_ma_sbr3.JPG.jpg,Soybean___healthy,8113d5fa1fbbbc622cd6,24,True,16,0.86773235,5.2172465e-05,9.860955
+8c67548a5e85617f7eeb,data/raw/plantdoc/test/Soyabean leaf/Soybean%20edamame%20leaf1.JPG.jpg,Soybean___healthy,8c67548a5e85617f7eeb,24,True,3,0.98778164,0.00045390567,7.6976213
+9448060734d3987a2744,data/raw/plantdoc/test/Soyabean leaf/fresh-soy-leaves-isolated-on-260nw-667193923.jpg,Soybean___healthy,9448060734d3987a2744,24,True,3,0.6111243,0.0013880793,6.5798345
+66524dd3b5f851de1421,data/raw/plantdoc/test/Soyabean leaf/leaf-raspberry-isolated-on-a-white-stock-photography-image-10106222-1625198.jpg,Soybean___healthy,66524dd3b5f851de1421,24,True,4,0.9387359,0.0019447283,6.242633
+59a98a9d17f9ee613f54,data/raw/plantdoc/test/Soyabean leaf/resistance1c.jpg,Soybean___healthy,59a98a9d17f9ee613f54,24,True,16,0.6383345,3.7495568e-08,17.099043
+51a124861d14757644bc,data/raw/plantdoc/test/Soyabean leaf/stock-photo-fresh-soy-leaves-isolated-on-white-94266130.jpg,Soybean___healthy,51a124861d14757644bc,24,True,3,0.9143503,0.0007034968,7.259447
+300fa568a9f5809bdcb8,data/raw/plantdoc/test/Soyabean leaf/stock-photo-fresh-soy-leaves-isolated-on-white-94700095.jpg,Soybean___healthy,300fa568a9f5809bdcb8,24,True,4,0.4257043,0.0037764313,5.5789757
+b85253bffa3a3d1d60a3,data/raw/plantdoc/test/Soyabean leaf/stock-photo-soy-leaf-isolated-on-white-background-120961801.jpg,Soybean___healthy,b85253bffa3a3d1d60a3,24,True,30,0.8800827,0.00096946716,6.938764
+769bd80d851775ac99da,data/raw/plantdoc/test/Squash Powdery mildew leaf/Powdery-Mildew-on-squash.jpg,Squash___Powdery_mildew,769bd80d851775ac99da,25,True,21,0.42104948,9.113256e-05,9.303195
+4e1ecd1d97819ed4685e,data/raw/plantdoc/test/Squash Powdery mildew leaf/powdery-mildew-erysiphe-plantani-on-young-sycamore-leaves-b774tm.jpg,Squash___Powdery_mildew,4e1ecd1d97819ed4685e,25,True,34,0.574674,0.00524703,5.250093
+25a3bd6d1fc69e37babf,data/raw/plantdoc/test/Squash Powdery mildew leaf/powdery-mildew-on-pumpkin-leaves-close-up-2.jpg,Squash___Powdery_mildew,25a3bd6d1fc69e37babf,25,True,37,0.72379565,0.09239136,2.3817217
+c2c86db99ce939a4316d,data/raw/plantdoc/test/Squash Powdery mildew leaf/powdery-mildew-sphaerotheca-fuliginea-infection-on-pumpkin-leaves-ajdkkx.jpg,Squash___Powdery_mildew,c2c86db99ce939a4316d,25,True,20,0.610249,1.252647e-05,11.287666
+0b79360356f619f4061f,data/raw/plantdoc/test/Squash Powdery mildew leaf/squash-leave-w-powd-mild.jpg,Squash___Powdery_mildew,0b79360356f619f4061f,25,True,29,0.4710347,0.0010372503,6.871182
+ed70490dc514845a4354,data/raw/plantdoc/test/Squash Powdery mildew leaf/surface.jpg,Squash___Powdery_mildew,ed70490dc514845a4354,25,True,11,0.5278261,3.6137915e-06,12.530753
+86de2f690b6330629e43,data/raw/plantdoc/test/Strawberry leaf/strawberry-leaf--stock-photo-1431216.jpg,Strawberry___healthy,86de2f690b6330629e43,27,True,23,0.31368533,0.26296726,1.3357258
+6754410eab4f0190a502,data/raw/plantdoc/test/Strawberry leaf/strawberry-leaf-22360816.jpg,Strawberry___healthy,6754410eab4f0190a502,27,True,3,0.86770004,0.00028164734,8.174855
+8f99c916f8d7f9bfca33,data/raw/plantdoc/test/Strawberry leaf/strawberry-leaves-collection-white-background-36684676.jpg,Strawberry___healthy,8f99c916f8d7f9bfca33,27,True,16,0.9140124,9.777514e-05,9.232841
+f09578d327fab941442f,data/raw/plantdoc/test/Strawberry leaf/strawberry-leaves-isolated-white-17473157.jpg,Strawberry___healthy,f09578d327fab941442f,27,True,3,0.8806449,0.0011660953,6.7540946
+b758ec61e945c684a33f,data/raw/plantdoc/test/Strawberry leaf/strawberry-leaves-isolated-white-34722259.jpg,Strawberry___healthy,b758ec61e945c684a33f,27,True,3,0.86486673,5.8686034e-08,16.651064
+5de81ed06892747cb2a1,data/raw/plantdoc/test/Strawberry leaf/strawberry-leaves-stock-image-948674.jpg,Strawberry___healthy,5de81ed06892747cb2a1,27,True,16,0.89232326,4.0065203e-08,17.032757
+d16ce43da140432a31d2,data/raw/plantdoc/test/Strawberry leaf/strawberry-leaves-stock-picture-948708.jpg,Strawberry___healthy,d16ce43da140432a31d2,27,True,3,0.3824016,1.0224528e-07,16.095892
+bea0d2e796131144bd63,data/raw/plantdoc/test/Strawberry leaf/wild-strawberry-leaf-top-view-rotated-KTBXCY.jpg,Strawberry___healthy,bea0d2e796131144bd63,27,True,16,0.93659264,3.1189649e-07,14.980595
+254ad76d349568d0af4f,data/raw/plantdoc/test/Tomato Early blight leaf/039b47d574bc4bb8a14259a1cd96a741.jpg,Tomato___Early_blight,254ad76d349568d0af4f,29,True,30,0.5124518,0.43587175,0.8304072
+ee3b0c82ceefb74068f0,data/raw/plantdoc/test/Tomato Early blight leaf/100983448.jpg,Tomato___Early_blight,ee3b0c82ceefb74068f0,29,True,8,0.9782452,4.5434004e-05,9.999249
+75f2cc9b30fdf2f733b2,data/raw/plantdoc/test/Tomato Early blight leaf/1234080-Early-Blight.jpg,Tomato___Early_blight,75f2cc9b30fdf2f733b2,29,True,20,0.9041402,0.003744306,5.587519
+073fda8d8e79b082a9ef,data/raw/plantdoc/test/Tomato Early blight leaf/Shoemaker_7068.JPG.jpg,Tomato___Early_blight,073fda8d8e79b082a9ef,29,True,7,0.59100085,0.0011294616,6.786014
+b553504ea11836b9cb8d,data/raw/plantdoc/test/Tomato Early blight leaf/bugs-and-blight-061.jpg,Tomato___Early_blight,b553504ea11836b9cb8d,29,True,26,0.83507407,0.00063139526,7.3675785
+c2760ae743a1f112eb74,data/raw/plantdoc/test/Tomato Early blight leaf/dscn3175.jpg,Tomato___Early_blight,c2760ae743a1f112eb74,29,True,26,0.9899358,0.0001301364,8.946927
+c4361a310723f5413d6a,data/raw/plantdoc/test/Tomato Early blight leaf/early_blight1-150x150.jpg,Tomato___Early_blight,c4361a310723f5413d6a,29,True,29,0.48962265,0.48962265,0.71412027
+12609affe3dd28aebed9,data/raw/plantdoc/test/Tomato Early blight leaf/earlyblight21_.jpg,Tomato___Early_blight,12609affe3dd28aebed9,29,True,8,0.42817056,0.007932222,4.836822
+3778a5bef735227f5482,data/raw/plantdoc/test/Tomato Early blight leaf/tomato_early-blight_01_zoom.jpg,Tomato___Early_blight,3778a5bef735227f5482,29,True,29,0.7540423,0.7540423,0.28230676
+293a9603d36c1cd38a83,data/raw/plantdoc/test/Tomato Septoria leaf spot/0.jpg,Tomato___Septoria_leaf_spot,293a9603d36c1cd38a83,32,True,29,0.92403156,2.2946691e-05,10.682337
+0fd16a817955a95f4b5c,data/raw/plantdoc/test/Tomato Septoria leaf spot/2STEM.jpg,Tomato___Septoria_leaf_spot,0fd16a817955a95f4b5c,32,True,16,0.659534,3.971379e-05,10.133812
+e484d0e1ac51df09c431,data/raw/plantdoc/test/Tomato Septoria leaf spot/2septoria-tomato.jpg,Tomato___Septoria_leaf_spot,e484d0e1ac51df09c431,32,True,8,0.46992022,0.00021739585,8.43379
+8f334844596efc1aa4e0,data/raw/plantdoc/test/Tomato Septoria leaf spot/55830b60a7cf2.image.jpg,Tomato___Septoria_leaf_spot,8f334844596efc1aa4e0,32,True,28,0.6341134,0.00041685734,7.7827663
+b7e12bfe448f6d5d05b2,data/raw/plantdoc/test/Tomato Septoria leaf spot/6134794031202304.jpeg.jpg,Tomato___Septoria_leaf_spot,b7e12bfe448f6d5d05b2,32,True,8,0.47585878,0.00023700506,8.347429
+bc618a705a2631329b73,data/raw/plantdoc/test/Tomato Septoria leaf spot/636227737977191231-septoria-leaf-spot-VT.jpg,Tomato___Septoria_leaf_spot,bc618a705a2631329b73,32,True,29,0.31088284,0.20427708,1.5882779
+616ff1e5fb787359ba6a,data/raw/plantdoc/test/Tomato Septoria leaf spot/6447731_orig.jpg,Tomato___Septoria_leaf_spot,616ff1e5fb787359ba6a,32,True,11,0.41670996,0.0004445321,7.718488
+c62569e59a37f0e92b45,data/raw/plantdoc/test/Tomato Septoria leaf spot/7-17-Photo3_Septoria-MARY.jpg,Tomato___Septoria_leaf_spot,c62569e59a37f0e92b45,32,True,8,0.91271895,1.8024604e-06,13.226358
+67b1094e12926ca61897,data/raw/plantdoc/test/Tomato Septoria leaf spot/RARZ4.jpg,Tomato___Septoria_leaf_spot,67b1094e12926ca61897,32,True,29,0.63333684,0.003170274,5.7539372
+c4aed6e9eb83cb8dfff0,data/raw/plantdoc/test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,Tomato___Septoria_leaf_spot,c4aed6e9eb83cb8dfff0,32,True,25,0.24281588,0.0002946438,8.129744
+635600a01e12e180ed01,data/raw/plantdoc/test/Tomato Septoria leaf spot/sept4disease-019.jpg,Tomato___Septoria_leaf_spot,635600a01e12e180ed01,32,True,9,0.61409855,9.360129e-06,11.579051
+52a3d9be142de3d085a2,data/raw/plantdoc/test/Tomato leaf/1684.jpg,Tomato___healthy,52a3d9be142de3d085a2,37,True,30,0.4570194,0.00025889341,8.259094
+d5a1b22a6be040caef83,data/raw/plantdoc/test/Tomato leaf/2013-08-20-06.jpg,Tomato___healthy,d5a1b22a6be040caef83,37,True,8,0.5612388,9.431513e-33,27.631021
+4de8974481232e61da0d,data/raw/plantdoc/test/Tomato leaf/90e2c0.jpg,Tomato___healthy,4de8974481232e61da0d,37,True,1,0.74845266,3.2199056e-14,27.631021
+0c1fd7be9bf94ac55d04,data/raw/plantdoc/test/Tomato leaf/DSCN1015.JPG.jpg,Tomato___healthy,0c1fd7be9bf94ac55d04,37,True,37,0.98637563,0.98637563,0.013718033
+423036f51fe567c4970a,data/raw/plantdoc/test/Tomato leaf/IMG_1246.jpg,Tomato___healthy,423036f51fe567c4970a,37,True,30,0.37311158,2.8520842e-06,12.767461
+85c8e3794cb4200ea81e,data/raw/plantdoc/test/Tomato leaf/Tomato59.JPG.jpg,Tomato___healthy,85c8e3794cb4200ea81e,37,True,12,0.8264938,9.933772e-16,27.631021
+d434b2147b183cf95378,data/raw/plantdoc/test/Tomato leaf/Tomato_leaf.jpg,Tomato___healthy,d434b2147b183cf95378,37,True,18,0.99872017,2.650333e-18,27.631021
+96f71449fd4aa2cd66b1,data/raw/plantdoc/test/Tomato leaf/main-qimg-d9c2a93f60568485c989670d9bbf703b.jpg,Tomato___healthy,96f71449fd4aa2cd66b1,37,True,3,0.4561782,6.104108e-06,12.006549
+d4b9494cb78d2404c319,data/raw/plantdoc/test/Tomato leaf bacterial spot/%2320+Bacterial+Spot+and+Speck.jpg,Tomato___Bacterial_spot,d4b9494cb78d2404c319,28,True,12,0.491962,2.773504e-06,12.795399
+336d61b5640f27da3dce,data/raw/plantdoc/test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg,Tomato___Bacterial_spot,336d61b5640f27da3dce,28,True,12,0.4630095,8.86834e-06,11.633023
+26b479880d0b378f30b4,data/raw/plantdoc/test/Tomato leaf bacterial spot/Bacterial_spots563.jpg,Tomato___Bacterial_spot,26b479880d0b378f30b4,28,True,30,0.37735355,7.3042955e-08,16.432219
+9e8ad301f42e0a342b91,data/raw/plantdoc/test/Tomato leaf bacterial spot/Tom_Bact3.jpg,Tomato___Bacterial_spot,9e8ad301f42e0a342b91,28,True,30,0.40211266,1.371079e-05,11.197328
+9175b7107ec0ac961434,data/raw/plantdoc/test/Tomato leaf bacterial spot/Tom_Bact7.jpg,Tomato___Bacterial_spot,9175b7107ec0ac961434,28,True,18,0.96829545,0.0029844393,5.8143435
+38ce748630fef6e36f4d,data/raw/plantdoc/test/Tomato leaf bacterial spot/Tomato%2BBacterial%2BSpot%2Bon%2BLeaves.jpg,Tomato___Bacterial_spot,38ce748630fef6e36f4d,28,True,29,0.68813527,0.0038495436,5.5598006
+57d560b0d188a7633f98,data/raw/plantdoc/test/Tomato leaf bacterial spot/bact-spot-fig-1.jpg,Tomato___Bacterial_spot,57d560b0d188a7633f98,28,True,11,0.4873442,0.02037188,3.8935997
+26b5fa5a6cecf8c41adf,data/raw/plantdoc/test/Tomato leaf bacterial spot/tomato_bacterial-speck_01_zoom.jpg,Tomato___Bacterial_spot,26b5fa5a6cecf8c41adf,28,True,18,0.50585735,0.025998387,3.6497207
+1259cd78e04d76b9937e,data/raw/plantdoc/test/Tomato leaf late blight/110822-206-Tomato-blight.jpg,Tomato___Late_blight,1259cd78e04d76b9937e,30,True,30,0.7329919,0.7329919,0.31062067
+e0e58f85f07657a9ec84,data/raw/plantdoc/test/Tomato leaf late blight/18c.jpg,Tomato___Late_blight,e0e58f85f07657a9ec84,30,True,16,0.9299653,6.395234e-05,9.657372
+09a3163af98fe6d6bf6c,data/raw/plantdoc/test/Tomato leaf late blight/636368370164094909-late-blight-15-.jpg,Tomato___Late_blight,09a3163af98fe6d6bf6c,30,True,8,0.26538736,0.11403868,2.1712174
+24c312483607dca9463c,data/raw/plantdoc/test/Tomato leaf late blight/70.jpg,Tomato___Late_blight,24c312483607dca9463c,30,True,8,0.8215456,0.0037489908,5.5862684
+3208c3ddd589f4216810,data/raw/plantdoc/test/Tomato leaf late blight/E%29Tomato-late-blight-foliar.jpg,Tomato___Late_blight,3208c3ddd589f4216810,30,True,30,0.8534599,0.8534599,0.15845673
+124522e79d0e28b3c0f4,data/raw/plantdoc/test/Tomato leaf late blight/IMG_5808.jpg,Tomato___Late_blight,124522e79d0e28b3c0f4,30,True,8,0.65328777,0.15063691,1.892883
+718caf4fbf10f177af2d,data/raw/plantdoc/test/Tomato leaf late blight/LateBlt09_06.jpg,Tomato___Late_blight,718caf4fbf10f177af2d,30,True,29,0.37609595,0.0765685,2.5695696
+de8f8d0e773d4a462bf5,data/raw/plantdoc/test/Tomato leaf late blight/dsc_8148cs.jpg,Tomato___Late_blight,de8f8d0e773d4a462bf5,30,True,18,0.46280324,0.044568412,3.11073
+e3d95e8dd50c1dd70082,data/raw/plantdoc/test/Tomato leaf late blight/image.jpg,Tomato___Late_blight,e3d95e8dd50c1dd70082,30,True,30,0.8186086,0.8186086,0.20014924
+0ba3930985a00190ce6e,data/raw/plantdoc/test/Tomato leaf late blight/late_blight_tomato_leaf_spore1x1200.jpg,Tomato___Late_blight,0ba3930985a00190ce6e,30,True,31,0.9997309,5.506149e-06,12.109645
+099304d59708e764e9b3,data/raw/plantdoc/test/Tomato leaf mosaic virus/9511.img.jpg,Tomato___Tomato_mosaic_virus,099304d59708e764e9b3,36,True,18,0.76267666,6.4766174e-20,27.631021
+d23340bdc23d935d17eb,data/raw/plantdoc/test/Tomato leaf mosaic virus/D%29AlfMov.jpg,Tomato___Tomato_mosaic_virus,d23340bdc23d935d17eb,36,True,8,0.6055076,7.948022e-16,27.631021
+0d2478f5a855a9c99f37,data/raw/plantdoc/test/Tomato leaf mosaic virus/Tomato-Mosaic-1wdr2jx-300x225.jpg,Tomato___Tomato_mosaic_virus,0d2478f5a855a9c99f37,36,True,30,0.65656894,1.7351162e-11,24.77736
+cefe40bee583ed07e280,data/raw/plantdoc/test/Tomato leaf mosaic virus/everystockphoto-21099455-l.jpg,Tomato___Tomato_mosaic_virus,cefe40bee583ed07e280,36,True,35,0.7713371,3.4820655e-06,12.567884
+691e4e06e0981acd1da3,data/raw/plantdoc/test/Tomato leaf mosaic virus/ill-tomato-of-tomato-mosaic-virus-DBE17N.jpg,Tomato___Tomato_mosaic_virus,691e4e06e0981acd1da3,36,True,8,0.36574426,5.482766e-10,21.324242
+7e78d296d8524da1e9fc,data/raw/plantdoc/test/Tomato leaf mosaic virus/page_2.jpg,Tomato___Tomato_mosaic_virus,7e78d296d8524da1e9fc,36,True,18,0.46204534,2.0150473e-14,27.631021
+0dfa222a66448447c47e,data/raw/plantdoc/test/Tomato leaf mosaic virus/tmv-tomato-34.jpg,Tomato___Tomato_mosaic_virus,0dfa222a66448447c47e,36,True,8,0.40168878,2.4385724e-10,22.134438
+1b1e28193f1c73c0e5ea,data/raw/plantdoc/test/Tomato leaf mosaic virus/tmv-tomato-9.jpg,Tomato___Tomato_mosaic_virus,1b1e28193f1c73c0e5ea,36,True,30,0.9628841,8.928801e-11,23.139154
+911ce206e463ff8030e5,data/raw/plantdoc/test/Tomato leaf mosaic virus/toma_TMV.jpg,Tomato___Tomato_mosaic_virus,911ce206e463ff8030e5,36,True,8,0.50821215,8.781583e-17,27.631021
+222d2acf32aa6cfa35c7,data/raw/plantdoc/test/Tomato leaf mosaic virus/tomato_virus_04_zoom.jpg,Tomato___Tomato_mosaic_virus,222d2acf32aa6cfa35c7,36,True,12,0.8156412,1.331153e-15,27.631021
+297e47efb8d91bffd527,data/raw/plantdoc/test/Tomato mold leaf/49%20Leafmold%20Bottom.jpg,Tomato___Leaf_Mold,297e47efb8d91bffd527,31,True,9,0.49255657,1.9193938e-07,15.466086
+b829f1a6e17fd07e4d5c,data/raw/plantdoc/test/Tomato mold leaf/50%20Leafmold%20Top.jpg,Tomato___Leaf_Mold,b829f1a6e17fd07e4d5c,31,True,8,0.5077375,7.3470633e-06,11.82121
+6e668dec3d05cc1fc956,data/raw/plantdoc/test/Tomato mold leaf/BIGSD.jpg,Tomato___Leaf_Mold,6e668dec3d05cc1fc956,31,True,29,0.36069062,0.0047851414,5.34224
+f98d2a89c51e9d1be2da,data/raw/plantdoc/test/Tomato mold leaf/black_leaf_mold_in_zina_tina.jpg,Tomato___Leaf_Mold,f98d2a89c51e9d1be2da,31,True,20,0.78755903,3.5253856e-06,12.555521
+1e649f3d74199efa38bf,data/raw/plantdoc/test/Tomato mold leaf/dscn6689.jpg,Tomato___Leaf_Mold,1e649f3d74199efa38bf,31,True,8,0.3031728,2.156146e-06,13.047188
+265cf5dd562c0fb76f61,data/raw/plantdoc/test/Tomato mold leaf/fungus-univ-of-minnesoeta.jpg,Tomato___Leaf_Mold,265cf5dd562c0fb76f61,31,True,20,0.43562666,4.0039406e-05,10.125647
+d3c7109358735acbe6b4,data/raw/plantdoc/test/grape leaf/0000.jpg,Grape___healthy,d3c7109358735acbe6b4,14,True,13,0.5128697,0.00032356344,8.036116
+1b4c483f31dc7b2d92f4,data/raw/plantdoc/test/grape leaf/730-grape-leaf-2560x1600-nature-wallpaper.jpg,Grape___healthy,1b4c483f31dc7b2d92f4,14,True,16,0.9986457,4.28877e-12,26.17502
+de2ba23ce0b05fdab975,data/raw/plantdoc/test/grape leaf/DSCN7317.JPG.jpg,Grape___healthy,de2ba23ce0b05fdab975,14,True,13,0.8541761,6.5326863e-06,11.938692
+c0e6a523b91f0b22389d,data/raw/plantdoc/test/grape leaf/P1130286.jpg,Grape___healthy,c0e6a523b91f0b22389d,14,True,18,0.50263226,0.00029407704,8.131669
+dfb96ad67278377bdfac,data/raw/plantdoc/test/grape leaf/depositphotos_3443387-stock-photo-the-green-grape-leaf-on.jpg,Grape___healthy,dfb96ad67278377bdfac,14,True,3,0.45108646,1.797012e-05,10.9268
+bfa8ef6a1f7f4225f554,data/raw/plantdoc/test/grape leaf/depositphotos_6898486-stock-photo-grape-leaves.jpg,Grape___healthy,bfa8ef6a1f7f4225f554,14,True,3,0.84834915,1.2031047e-05,11.32802
+4caa068225c880c7fa07,data/raw/plantdoc/test/grape leaf/grape-leaf-14309623.jpg,Grape___healthy,4caa068225c880c7fa07,14,True,16,0.6638014,0.0009911781,6.9166164
+dd19156604ff98b6fcf9,data/raw/plantdoc/test/grape leaf/grape-leaf-picture-id119212425?k=6&m=119212425&s=612x612&w=0&h=8RZBWGcvXe4tAwhhvYZVFzWyRyiN5iTxKfWBpPT1FcU=.jpg,Grape___healthy,dd19156604ff98b6fcf9,14,True,3,0.40871894,0.0155969765,4.1606784
+ec1b36b96dd799d21663,data/raw/plantdoc/test/grape leaf/grapes-leaves.jpg,Grape___healthy,ec1b36b96dd799d21663,14,True,19,0.7685152,1.2268668e-05,11.308462
+0059d4bd1e10c5a2cd21,data/raw/plantdoc/test/grape leaf/grapevine-leaf-7466071.jpg,Grape___healthy,0059d4bd1e10c5a2cd21,14,True,3,0.47792292,0.00036757457,7.908584
+0bb0e0b0403005d8739c,data/raw/plantdoc/test/grape leaf/latest?cb=20100621160325.jpg,Grape___healthy,0bb0e0b0403005d8739c,14,True,16,0.7610246,0.00050859567,7.583857
+3ba89627313e5ba90075,data/raw/plantdoc/test/grape leaf/vitis-riparia-le-ahaines-b.jpg,Grape___healthy,3ba89627313e5ba90075,14,True,12,0.29137376,0.0039943107,5.5228844
+b773af53499094e1d596,data/raw/plantdoc/test/grape leaf black rot/03gb.jpg,Grape___Black_rot,b773af53499094e1d596,11,True,26,0.4105779,0.06936513,2.668371
+59c6a04e6b7908af0842,data/raw/plantdoc/test/grape leaf black rot/35589125035_662dd5b258_b.jpg,Grape___Black_rot,59c6a04e6b7908af0842,11,True,18,0.92337286,1.5626516e-05,11.066542
+90c8e6b352dc6aafb0f4,data/raw/plantdoc/test/grape leaf black rot/5-29black-rot-chardRR.jpg,Grape___Black_rot,90c8e6b352dc6aafb0f4,11,True,12,0.99977154,9.469984e-06,11.567384
+0b1559b64d1cad7466d9,data/raw/plantdoc/test/grape leaf black rot/Black%20rot%20on%20foliage.jpg,Grape___Black_rot,0b1559b64d1cad7466d9,11,True,9,0.2969947,0.006048907,5.1078777
+afe0117890576c9d504a,data/raw/plantdoc/test/grape leaf black rot/Black%20rot%20on%20foliage2.jpg,Grape___Black_rot,afe0117890576c9d504a,11,True,20,0.3585843,0.0002815421,8.175228
+0a6b27f05cf64dc8392e,data/raw/plantdoc/test/grape leaf black rot/brleaf2_zoom.jpg,Grape___Black_rot,0a6b27f05cf64dc8392e,11,True,12,0.6249543,0.002254823,6.0946836
+b86c21f9ad7c934b0f6e,data/raw/plantdoc/test/grape leaf black rot/grape_F15a.jpg,Grape___Black_rot,b86c21f9ad7c934b0f6e,11,True,16,0.6257084,0.00016776985,8.692918
+a4bcb633bd20aca8c0ad,data/raw/plantdoc/test/grape leaf black rot/piano%20gully%20spray%20seed%20damage%2006%20%289%29.JPG.jpg,Grape___Black_rot,a4bcb633bd20aca8c0ad,11,True,14,0.2832492,0.19179568,1.6513246
