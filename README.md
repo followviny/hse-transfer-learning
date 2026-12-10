@@ -91,7 +91,6 @@ Baseline без аугментаций получил **0.902 ± 0.040 на Plan
 
 **Материалы:** [ноутбук с результатами](ML.ipynb),
 [PDF по чекпоинту 3](reports/ml/checkpoint3.pdf),
-[Сделали PDF репортик](reports/ml/checkpoint3.md),
 [код обучения](scripts/ml_core.py),
 [настройки экспериментов](configs/ml.json),
 [итоговые метрики](reports/ml/test_metrics.csv).
