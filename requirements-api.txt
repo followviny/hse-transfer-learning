@@ -1,0 +1,12 @@
+fastapi==0.168.4
+uvicorn==0.38.0
+pydantic==2.12.5
+python-multipart==0.0.37
+SQLAlchemy==2.0.45
+psycopg[binary]==3.3.2
+alembic==1.17.2
+PyJWT==2.15.1
+Pillow==13.0.0
+httpx2==2.18.2
+pytest==9.0.2
+numpy==2.3.5

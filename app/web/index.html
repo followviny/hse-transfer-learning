@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Гербарий · Проверка листа</title>
+  <link rel="stylesheet" href="/web/style.css">
+  <script defer src="/web/leaf.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 42 42" width="38" height="38" aria-hidden="true">
+        <path fill="#236347" d="M20 39C16 9 30 9 40 3c1 24-5 28-17 30l9-18c-6 7-10 15-12 24Z"/>
+        <path fill="#76a157" d="M18 29C1 28 4 14 1 11c13 2 17 6 17 16L9 18Z"/>
+      </svg>Гербарий
+    </div>
+    <span id="status" role="status">Проверка связи</span>
+    <a class="swagger" href="/docs" target="_blank" rel="noopener" title="Документация и проверка API в новой вкладке">
+      Открыть Swagger
+      <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 15 15 5M5 5h10v10"/>
+      </svg>
+    </a>
+  </header>
+  <main>
+    <h1>Что с листом?</h1>
+    <p class="lead">Модель определит растение и оценит состояние листа по фото.</p>
+    <section class="workspace" aria-label="Проверка фотографии">
+      <div class="left">
+        <input hidden type="file" id="file" accept="image/png,image/jpeg">
+        <button id="drop" type="button">
+          <img class="branch" src="/web/branch.svg" alt="">
+          <strong>Перетащите фото сюда</strong>
+          <span class="formats">JPEG или PNG · до 10 МиБ · до 20 Мп</span>
+          <span class="primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 16V3m-5 5 5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
+            </svg>Выбрать фото
+          </span>
+        </button>
+        <div id="preview" hidden>
+          <img id="photo" alt="Выбранный снимок">
+          <button id="reset" type="button" aria-label="Сбросить фото">×</button>
+        </div>
+      </div>
+      <div class="right">
+        <div id="examples">
+          <h2>Попробуйте на примере</h2>
+          <p>Три снимка из PlantVillage. Можно сравнить прогноз с разметкой.</p>
+          <div class="samples">
+            <button type="button" data-label="Яблоня · Парша"><img alt="" src="/examples/leaf.jpg">Яблоня</button>
+            <button type="button" data-label="Томат · Здоровый лист"><img alt="" src="/examples/tomato.jpg">Томат</button>
+            <button type="button" data-label="Виноград · Черная гниль"><img alt="" src="/examples/grape.jpg">Виноград</button>
+          </div>
+        </div>
+        <div id="selection" hidden>
+          <h2>Фото выбрано</h2>
+          <p id="filename"></p>
+          <button type="button" id="analyze" class="primary">Проверить лист</button>
+        </div>
+        <div id="output" aria-live="polite" hidden>
+          <div class="eyebrow">Прогноз модели</div>
+          <h2 id="plant"></h2>
+          <div id="condition"></div>
+          <div class="score">Оценка модели <b id="percent"></b></div>
+          <progress id="bar" max="1" value="0" aria-label="Оценка модели"></progress>
+          <div id="reference" hidden></div>
+          <p id="timing"></p>
+          <button type="button" id="again" class="primary">Проверить еще фото</button>
+        </div>
+        <p id="error" role="alert" hidden></p>
+      </div>
+    </section>
+    <div class="notes">
+      <details>
+        <summary>Как лучше снять лист?</summary>
+        <p>Снимите один лист целиком на однотонном фоне при рассеянном свете. Проверьте, что мелкие пятна в фокусе.</p>
+      </details>
+      <details>
+        <summary>Как понимать оценку?</summary>
+        <p>Процент показывает, какой вес модель дала выбранному классу из 38 вариантов. Даже при высокой оценке она может ошибиться, особенно на сложном фоне. Это учебный прогноз.</p>
+      </details>
+    </div>
+  </main>
+  <footer><span>SmallCNN · PlantVillage</span><span>В истории хранится только результат проверки</span></footer>
+</body>
+</html>

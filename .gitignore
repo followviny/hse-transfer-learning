@@ -12,3 +12,9 @@ tmp/
 data/processed/*.parquet
 data/processed/embeddings.npy
 reports/ml/figures/
+
+# Local service settings and test caches
+.env
+.env.*
+!.env.example
+.pytest_cache/
